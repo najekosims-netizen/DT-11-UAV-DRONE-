@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ijulu UAV Builder</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="app">
+<h1>Ijulu UAV Builder</h1>
+<p class="sub">Parametric fuselage, ribs, wings, tail, clamp pods and belly camera. Pure HTML, CSS and JS, no build step.</p>
+
+<div id="tabs" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px"></div>
+
+<!-- Fuselage tab -->
+<div id="pF">
+<div id="cF"></div>
+<div id="mx" style="font-size:13px;color:var(--text-secondary);margin:8px 0"></div>
+<svg id="bp" width="100%" viewBox="0 0 380 325" style="display:block"></svg>
+<div style="font-size:14px;font-weight:500;margin:16px 0 4px">3D check</div>
+<svg id="v2" width="100%" viewBox="0 0 380 250" style="display:block"></svg>
+<div id="c3F"></div>
+<div style="font-size:14px;font-weight:500;margin:16px 0 6px">Ribs <span id="rc" style="font-weight:400;color:var(--text-secondary)"></span></div>
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px" id="rb"></div>
+<div id="rl"></div>
+<svg id="sec" width="100%" viewBox="0 0 380 200" style="display:block;margin-top:10px"></svg>
+</div>
+
+<!-- Wings tab -->
+<div id="pW" style="display:none"><div id="cW"></div><div id="wi" style="font-size:13px;color:var(--text-secondary);margin:8px 0"></div><svg id="wsv" width="100%" viewBox="0 0 380 300" style="display:block"></svg></div>
+
+<!-- Tail tab -->
+<div id="pT" style="display:none"><div id="cT"></div><svg id="tsv" width="100%" viewBox="0 0 380 300" style="display:block;margin-top:8px"></svg></div>
+
+<!-- Clamp pods tab -->
+<div id="pP" style="display:none"><div id="cP"></div><svg id="psv" width="100%" viewBox="0 0 380 400" style="display:block;margin-top:8px"></svg></div>
+
+<!-- Camera tab -->
+<div id="pC" style="display:none"><div id="cC"></div><svg id="csv" width="100%" viewBox="0 0 380 300" style="display:block;margin-top:8px"></svg></div>
+
+<!-- Ribs (PVC) tab -->
+<div id="pR" style="display:none"><div id="cR"></div><svg id="rsv" width="100%" viewBox="0 0 380 400" style="display:block;margin-top:8px"></svg></div>
+
+<!-- All together tab -->
+<div id="pA" style="display:none">
+<div id="ab" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px"></div>
+<svg id="v" width="100%" viewBox="0 0 380 340" style="display:block"></svg>
+<div id="c3A"></div>
+</div>
+</main>
+
+<!-- Classic scripts, order matters: each file uses globals from the ones above it -->
+<script src="js/config.js"></script>
+<script src="js/geometry.js"></script>
+<script src="js/helpers.js"></script>
+<script src="js/draw-fuselage.js"></script>
+<script src="js/draw-wing-tail.js"></script>
+<script src="js/draw-pods-camera.js"></script>
+<script src="js/draw-ribs.js"></script>
+<script src="js/draw-3d.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
